@@ -12,7 +12,6 @@ from mediapipe.tasks.python import vision
 OS = platform.system()
 
 MODEL_PATH = "./hand_landmarker.task"
-MODEL_URL = "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task"
 
 HAND_CONNECTIONS = frozenset(
     [
